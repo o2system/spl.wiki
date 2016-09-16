@@ -39,6 +39,13 @@ O2System\Spl\Datastructures\SplArrayObject class constructor.
 #### Example
 ```php
 
-$vehicles = new SplArrayObject( [ 'cars' => [ 'Ferrari', 'Porsche' ] ], SplArrayObject::ARRAY_AS_PROPS );
+$vehicles = new SplArrayObject( 
+        [ 
+            'cars' => [ 
+                'Ferrari',
+                'Porsche' 
+            ] 
+        ], SplArrayObject::ARRAY_AS_PROPS 
+);
 ```
 ---
