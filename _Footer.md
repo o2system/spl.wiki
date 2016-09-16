@@ -1,1 +1,1 @@
-> see: http://php.net/manual/en/class.arrayobject.php
+Copyright (c) 2016 Steeve Andrian Salim - O2System PHP Framework
