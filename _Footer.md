@@ -1,0 +1,1 @@
+> see: http://php.net/manual/en/class.arrayobject.php
