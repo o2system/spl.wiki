@@ -16,7 +16,7 @@ O2System\Spl\Datastructures\SplArrayObject
 use O2System\Spl\Datastructures\SplArrayObject;
 
 $vehicles = new SplArrayObject();
-$vehicles['cars'] = ['Ferrari', 'Porsche'];
+$vehicles[ 'cars' ] = [ 'Ferrari', 'Porsche' ];
 ```
 
 ## Methods Reference
@@ -34,7 +34,7 @@ O2System\Spl\Datastructures\SplArrayObject class constructor.
 ##### Return
 | Type  | Description |
 | ----- | ----------- |
-| `void` | *no returns* |
+| `SplArrayObject` | *Returns an SplArrayObject object on success.* |
 
 #### Example
 ```php
