@@ -1,4 +1,3 @@
-# SplArrayObject
 This class is an extension class from [ArrayObject](http://php.net/manual/en/class.arrayobject.php), the purposes of this class is allows objects to work as arrays. The SplArrayObject class is use ArrayConversionTrait and ArrayFunctionsTrait to robust the class functionalities.
 
 ## Namespace
