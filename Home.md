@@ -15,13 +15,13 @@ Manual Installation
 2. Extract into your project folder.
 3. Require the autoload.php file.<br>
 ```php
-require your_project_folder_path/spl-master/src/autoload.php
+require 'your-project-folder-path/spl-master/src/autoload.php';
 ```
 
 Documentation
 -------------
 ### Datastructures
-* SplArrayObject
+* [SplArrayObject](https://github.com/o2system/spl/wiki/SplArrayObject)
 * SplArrayQueque
 * SplArrayStack
 * SplArrayStorage
@@ -48,7 +48,7 @@ Please kindly mail us at [o2system.framework@gmail.com](mailto:o2system.framewor
 
 Bugs and Issues
 ---------------
-Please kindly submit your [issues at Github](http://github.com/o2system/spl/issues) so we can track all the issues along development and send a [pull request](http://github.com/o2system/spl/pulls) to this repository.
+Please kindly submit your [issues at Github](http://github.com/o2system/spl/issues) so we can track all the issues along the development and send a [pull request](http://github.com/o2system/spl/pulls) to this repository.
 
 System Requirements
 -------------------
