@@ -82,4 +82,18 @@ if( $vehicles->has() )
     // if a value exists in the storage
 }
 ```
+
+### `SplArrayQueue::getArrayCopy`
+Creates a copy of the storage.
+
+##### Return
+| Type  | Description |
+| ----- | ----------- |
+| `array` | *Returns A copy of the storage.* |
+
+#### Example
+```php
+
+//contohnya
+```
 ---
