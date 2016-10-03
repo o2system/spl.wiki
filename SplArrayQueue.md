@@ -59,4 +59,27 @@ if( $vehicles->isEmpty() )
     // if the array storage is empty
 }
 ```
+
+### `SplArrayQueue::has`
+Checks if a value exists in the storage.
+
+##### Parameter
+| Parameter | type | Requirement | Description |
+| --------- | ---- | ----------- | ----------- |
+| `$needle` | `mixed` | **optional** | *The searched value* |
+| `$strict` | `bool` | **optional** | *If the third parameter strict is set to TRUE then the in_array() function will also check the types of the needle in the haystack* |
+
+##### Return
+| Type  | Description |
+| ----- | ----------- |
+| `bool` | *Returns TRUE if a value exists in the storage.* |
+
+#### Example
+```php
+
+if( $vehicles->has() ) 
+{
+    // if a value exists in the storage
+}
+```
 ---
