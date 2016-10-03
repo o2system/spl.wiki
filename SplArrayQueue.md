@@ -1,4 +1,4 @@
-This class is an extension class from [ArrayObject](http://php.net/manual/en/class.arrayobject.php), the purposes of this class is allows objects to work as arrays. The SplArrayObject class is use ArrayConversionTrait and ArrayFunctionsTrait to robust the class functionalities.
+The SplStack class provides the main functionalities of a stack implemented using a doubly linked list and the iterator mode is based on FIFO (First In First Out).
 
 ## Namespace
 ```php
@@ -12,39 +12,51 @@ O2System\Spl\Datastructures\SplArrayQueue
 
 ## Usage Example
 ```php
-use O2System\Spl\Interfaces\SplArrayInterface;
+use O2System\Spl\Datastructures\SplArrayQueue;
 
-$vehicles = new SplArrayObject();
-$vehicles[ 'cars' ] = [ 'Ferrari', 'Porsche' ];
+$vehicles = new SplArrayQueue();
+$vehicles->push( 'Ferrari' );
 ```
 
 ## Methods Reference
 
 ### `SplArrayQueue::__construct`
 O2System\Spl\Datastructures\SplArrayQueue class constructor.
-> see: http://php.net/manual/en/class.arrayobject.php
+> see: http://php.net/manual/en/class.splqueue.php
 
 ##### Parameter
 | Parameter | type | Requirement | Description |
 | --------- | ---- | ----------- | ----------- |
-| `$array` | `array` | **optional** | *initial array* |
-| `$flag` | `int` | **optional** | *[ArrayObject Flags](http://php.net/manual/en/class.arrayobject.php#arrayobject.constants.flags)* |
+| `$queue` | `array` | **optional** | *initial array* |
 
 ##### Return
 | Type  | Description |
 | ----- | ----------- |
-| `SplArrayObject` | *Returns an SplArrayObject object on success.* |
+| `SplArrayQueue ` | *Returns an SplArrayQueue object on success.* |
 
 #### Example
 ```php
 
-$vehicles = new SplArrayObject( 
-        [ 
-            'cars' => [ 
+$vehicles = new SplArrayQueue ( [ 
                 'Ferrari',
                 'Porsche' 
-            ] 
-        ], SplArrayObject::ARRAY_AS_PROPS 
-);
+            ] );
+```
+
+### `SplArrayQueue::isEmpty`
+Checks if the array storage is empty.
+
+##### Return
+| Type  | Description |
+| ----- | ----------- |
+| `bool` | *Returns TRUE if the array storage is empty.* |
+
+#### Example
+```php
+
+if( $vehicles->isEmpty() ) 
+{
+    // if the array storage is empty
+}
 ```
 ---
