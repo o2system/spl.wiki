@@ -47,4 +47,12 @@ $vehicles = new SplArrayObject(
         ], SplArrayObject::ARRAY_AS_PROPS 
 );
 ```
+
+### `SplArrayObject::isEmpty`
+Checks if the array storage is empty.
+
+##### Return
+| Type  | Description |
+| ----- | ----------- |
+| `bool` | *Returns an TRUE on success and FALSE on failed.* |
 ---
